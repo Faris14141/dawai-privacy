@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Dawai (دوائي)</title>
+<style>
+  :root {
+    --cream:  #FBF7F0;
+    --forest: #1A3A32;
+    --sage:   #5C8374;
+    --soft:   #93B1A6;
+    --amber:  #E8A33D;
+    --coral:  #E76F51;
+    --ink:    #1A2421;
+    --paper:  #FFFFFF;
+    --rule:   #E5DECF;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: 'Source Serif Pro', Georgia, 'Times New Roman', serif;
+    line-height: 1.7;
+    font-size: 18px;
+  }
+
+  body.large-text { font-size: 22px; }
+
+  .sans {
+    font-family: -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  }
+
+  /* ── Header ───────────────────────────────────────────── */
+  header {
+    background: var(--forest);
+    color: var(--cream);
+    padding: 48px 24px 64px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  header::after {
+    content: "";
+    position: absolute;
+    bottom: -1px; left: 0; right: 0;
+    height: 48px;
+    background: var(--cream);
+    border-radius: 100% 100% 0 0 / 48px 48px 0 0;
+  }
+
+  .pill-mark {
+    font-size: 44px;
+    display: inline-block;
+    margin-bottom: 12px;
+  }
+
+  header h1 {
+    margin: 0;
+    font-size: clamp(28px, 5vw, 40px);
+    font-weight: 700;
+    letter-spacing: 0.01em;
+  }
+
+  header .arabic-name {
+    font-family: -apple-system, 'Segoe UI', Tahoma, sans-serif;
+    font-size: 20px;
+    color: var(--soft);
+    margin-top: 6px;
+  }
+
+  header .tagline {
+    margin-top: 14px;
+    font-family: -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    color: var(--soft);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  /* ── Layout ───────────────────────────────────────────── */
+  main {
+    max-width: 720px;
+    margin: -16px auto 0;
+    padding: 0 24px 80px;
+  }
+
+  .meta-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-family: -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-size: 13px;
+    color: var(--sage);
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 20px;
+    margin-bottom: 36px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+
+  .text-toggle {
+    font-family: inherit;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    color: var(--forest);
+    border-radius: 100px;
+    padding: 8px 16px;
+    font-size: 13px;
+    cursor: pointer;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    transition: background 0.15s ease, color 0.15s ease;
+  }
+  .text-toggle:hover { background: var(--forest); color: var(--cream); }
+  .text-toggle:focus-visible { outline: 3px solid var(--amber); outline-offset: 2px; }
+
+  h2 {
+    font-size: clamp(22px, 4vw, 28px);
+    color: var(--forest);
+    margin: 56px 0 16px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--rule);
+  }
+
+  h2 .num {
+    font-family: -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: var(--amber);
+    font-weight: 700;
+    font-size: 0.6em;
+    vertical-align: middle;
+    margin-right: 10px;
+    letter-spacing: 0.08em;
+  }
+
+  h3 {
+    font-size: 1.15em;
+    color: var(--forest);
+    margin: 28px 0 10px;
+  }
+
+  p, li { color: var(--ink); }
+
+  ul { padding-right: 0; padding-left: 1.4em; }
+
+  a { color: var(--coral); text-decoration: underline; text-decoration-color: rgba(231,111,81,0.35); }
+  a:hover { text-decoration-color: var(--coral); }
+
+  .lede {
+    font-size: 1.15em;
+    color: var(--sage);
+    border-right: 3px solid var(--amber);
+    padding-right: 18px;
+    margin: 0 0 8px;
+  }
+
+  .card {
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 18px;
+    padding: 22px 24px;
+    margin: 18px 0;
+  }
+
+  .card h3 { margin-top: 0; }
+
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-size: 0.85em;
+    margin: 18px 0;
+  }
+  .data-table th, .data-table td {
+    text-align: left;
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--rule);
+    vertical-align: top;
+  }
+  .data-table th {
+    color: var(--forest);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-size: 0.8em;
+    font-weight: 700;
+  }
+  .data-table td { color: var(--ink); }
+  .data-table tr:last-child td { border-bottom: none; }
+
+  .pill-tag {
+    display: inline-block;
+    background: var(--cream);
+    border: 1px solid var(--rule);
+    color: var(--sage);
+    font-family: -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-size: 0.75em;
+    font-weight: 700;
+    border-radius: 100px;
+    padding: 3px 12px;
+    margin: 2px 4px 2px 0;
+    letter-spacing: 0.04em;
+  }
+
+  footer {
+    text-align: center;
+    font-family: -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-size: 13px;
+    color: var(--sage);
+    padding: 40px 24px 60px;
+  }
+
+  footer .pill-mark { font-size: 22px; opacity: 0.6; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="pill-mark">💊</div>
+  <h1>Dawai Privacy Policy</h1>
+  <div class="arabic-name">دوائي</div>
+  <div class="tagline">Voice-guided medication reminders</div>
+</header>
+
+<main>
+  <div class="meta-bar">
+    <span>Last updated: June 14, 2026</span>
+    <button class="text-toggle" id="textToggle" aria-pressed="false">Larger text</button>
+  </div>
+
+  <p class="lede">
+    Dawai (دوائي) is a medication reminder app built for people with visual
+    impairments, with optional support from a family member or caregiver. This
+    page explains, in plain language, what information the app collects, why,
+    and how it is used.
+  </p>
+  <p>
+    By using Dawai, you agree to the practices described in this policy.
+    If you have any questions, you can reach us using the contact details at the
+    bottom of this page.
+  </p>
+
+  <h2><span class="num">01</span>Who We Are</h2>
+  <p>
+    Dawai is an independent application designed to help patients —
+    particularly blind and low-vision users — remember to take their medication
+    on time, and to optionally keep a trusted family member informed if a dose
+    is missed.
+  </p>
+
+  <h2><span class="num">02</span>Information We Collect</h2>
+  <p>To provide reminders and (optionally) family alerts, the app collects:</p>
+
+  <table class="data-table">
+    <tr>
+      <th>Information</th>
+      <th>Why we collect it</th>
+    </tr>
+    <tr>
+      <td>Your name and age</td>
+      <td>To personalize reminder messages.</td>
+    </tr>
+    <tr>
+      <td>Your WhatsApp phone number</td>
+      <td>To send you medication reminders by voice note or text message.</td>
+    </tr>
+    <tr>
+      <td>A family member's phone number (optional)</td>
+      <td>To send an alert if a dose is missed, only if you choose to enable family supervision.</td>
+    </tr>
+    <tr>
+      <td>Medication details (name, dose, schedule, expiry date, instructions)</td>
+      <td>To generate accurate reminders at the right times.</td>
+    </tr>
+    <tr>
+      <td>Voice messages you send in reply</td>
+      <td>To confirm whether you have taken your medication.</td>
+    </tr>
+    <tr>
+      <td>Barcode data from medication packaging (optional)</td>
+      <td>To look up medication details automatically when you scan a package.</td>
+    </tr>
+  </table>
+
+  <h2><span class="num">03</span>How We Use Your Information</h2>
+  <ul>
+    <li>To send scheduled medication reminders by WhatsApp, as a voice note or text message, based on your preferences.</li>
+    <li>To understand your reply ("yes" / "no", spoken or typed) and mark a dose as taken.</li>
+    <li>To notify a family member or caregiver if a dose is missed, only if you have enabled this feature.</li>
+    <li>To look up medication information when you scan a barcode.</li>
+  </ul>
+  <p>We do not sell your information, and we do not use it for advertising.</p>
+
+  <h2><span class="num">04</span>Voice Reminders &amp; Third-Party Services</h2>
+  <p>
+    To provide voice-based reminders and understand spoken replies, Dawai
+    relies on the following third-party services. Each only receives the minimum
+    information needed to perform its task:
+  </p>
+
+  <div class="card">
+    <h3>Twilio (WhatsApp messaging)</h3>
+    <p>
+      Used to send and receive WhatsApp messages — including reminder text,
+      voice notes, and your replies. Twilio processes your phone number and
+      message content solely to deliver these messages.
+    </p>
+    <span class="pill-tag">Phone number</span>
+    <span class="pill-tag">Message content</span>
+  </div>
+
+  <div class="card">
+    <h3>ElevenLabs (voice generation)</h3>
+    <p>
+      Used to generate the spoken audio for your medication reminders.
+      The text of your reminder (medication name, dose, and time) is sent to
+      ElevenLabs to produce an audio file, which is then sent to you via WhatsApp.
+    </p>
+    <span class="pill-tag">Reminder text only</span>
+  </div>
+
+  <div class="card">
+    <h3>OpenAI (speech-to-text)</h3>
+    <p>
+      When you reply with a voice note, it is transcribed using OpenAI's
+      Whisper model so the app can understand your response (for example,
+      "yes" or "no"). Voice replies are processed only to extract this
+      confirmation and are not used for any other purpose.
+    </p>
+    <span class="pill-tag">Voice reply audio</span>
+  </div>
+
+  <div class="card">
+    <h3>Open Food Facts / OpenFDA (barcode lookup)</h3>
+    <p>
+      When you scan a medication barcode, the barcode number is sent to these
+      public, open databases to try to find the product name and details
+      automatically.
+    </p>
+    <span class="pill-tag">Barcode number only</span>
+  </div>
+
+  <h2><span class="num">05</span>Data Storage</h2>
+  <p>
+    Your profile, medication list, and settings are stored locally on your
+    device. Reminder confirmations are temporarily held on our server only
+    long enough to sync your "taken" status back to the app, and are then
+    cleared.
+  </p>
+  <p>
+    You can permanently delete all data stored on your device at any time
+    using the "Reset App" option in the account screen.
+  </p>
+
+  <h2><span class="num">06</span>Family Supervision</h2>
+  <p>
+    Family supervision is entirely optional and can be turned on or off at
+    any time from the account settings. When enabled, a family member's
+    phone number is used only to send a WhatsApp alert if a scheduled
+    medication has not been confirmed within the time window you choose.
+    When disabled, no information is shared with anyone besides you.
+  </p>
+
+  <h2><span class="num">07</span>Your Choices &amp; Rights</h2>
+  <ul>
+    <li>Choose whether reminders are sent as voice notes or text messages.</li>
+    <li>Turn family supervision on or off at any time.</li>
+    <li>Delete a medication, or reset the entire app and all stored data, at any time.</li>
+    <li>Contact us to ask what information is associated with your phone number, or to request its deletion from our servers.</li>
+  </ul>
+
+  <h2><span class="num">08</span>Children's Privacy</h2>
+  <p>
+    Dawai is not directed at children and is not knowingly used to
+    collect information from children under 13.
+  </p>
+
+  <h2><span class="num">09</span>Changes to This Policy</h2>
+  <p>
+    We may update this privacy policy from time to time to reflect changes
+    to the app or applicable law. The "last updated" date at the top of this
+    page will reflect the most recent revision.
+  </p>
+
+  <h2><span class="num">10</span>Contact Us</h2>
+  <p>
+    If you have any questions about this privacy policy or how your
+    information is handled, please contact:
+  </p>
+  <p>
+    <strong>Faris Alrebdi</strong><br>
+    Email: <a href="mailto:dawaiy.app@gmail.com">dawaiy.app@gmail.com</a>
+  </p>
+</main>
+
+<footer>
+  <div class="pill-mark">💊</div>
+  <p>Dawai — دوائي</p>
+</footer>
+
+<script>
+  const btn = document.getElementById('textToggle');
+  btn.addEventListener('click', () => {
+    const active = document.body.classList.toggle('large-text');
+    btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    btn.textContent = active ? 'Normal text' : 'Larger text';
+  });
+</script>
+
+</body>
+</html>
